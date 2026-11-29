@@ -52,6 +52,19 @@ conversion of the checked build.
 
 If XeLaTeX requests another pass, repeat `run_xelatex` before PDF conversion.
 
+## License
+
+The English exposition (LaTeX and PDF) and the original repository
+documentation are available under Creative Commons Attribution 4.0
+International, to the extent the contributors are authorized to grant
+these rights. Credit Levent Alpöge and Claude for the proof and Kaiwen Jin
+for the English exposition.
+[License text](LICENSE) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+Material adapted from the upstream Lean projects is subject to the
+Apache License, Version 2.0.
+[Apache license text](LICENSES/Apache-2.0.txt) · [Upstream notices](LICENSES/NOTICE)
+
 ## Revision and errata
 
 Equation numbers (67) and (119) refer to the 322-page edition at `163ad1f`.
