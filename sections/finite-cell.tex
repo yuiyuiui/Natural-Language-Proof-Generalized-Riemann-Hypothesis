@@ -80,7 +80,7 @@ Set \(K_1=K(g)\) in this finite group. Define
 \(\chi_g(ux)=\psi(g^{-1}\sigma(u))\) for \(u\in\mathsf U\)
 and \(x\in K_1\), and set it equal to zero elsewhere.
 Here \(\sigma\) is the sum of the specified simple-root
-entries. For \(K_1\subset Z\subset K\), define
+entries. For \(K_1\subseteq Z\subseteq K\) with \(K_1Z=Z\), define
 \[
  W_Z(y)_a=\chi_g(ya^{-1}),\quad a\in K_1\backslash Z,
  \qquad
@@ -88,16 +88,20 @@ entries. For \(K_1\subset Z\subset K\), define
 \]
 The character is trivial on \(\mathsf U\cap K_1\), so these
 formulas are independent of the choices of representatives.
-The phases in the following identity follow by multiplying
-out \(\chi_g(uy)\) and \(\chi_g(uyx)\) on the same
-congruence coset:
+Use the Hermitian pairing linear in the second argument.
+For \(a\in K_1\backslash Z\), the set of \(u\in\mathsf U\)
+with \(uy\in K_1a\) is empty if \(\chi_g(ya^{-1})=0\).
+Otherwise, choosing one such \(u_a\), it is
+\((\mathsf U\cap K_1)u_a\), of Haar mass \(m_g\).
+On this coset, \(1_Z(uy)=1\), and left \(\mathsf U\)-covariance
+and right \(K_1\)-invariance give
+\(\chi_g(uyx(uy)^{-1})=\overline{\chi_g(ya^{-1})}\chi_g(yxa^{-1})\).
+Summing over \(K_1\backslash Z\) gives
 \begin{equation}\label{eq:finite-cell-phase-pair}
  m_g\pa{W_Z(y)}{W_Z(yx)}
    =\int_{\mathsf U}1_Z(uy)\chi_g(uyx(uy)^{-1})\,du .
 \end{equation}
-We take the Hermitian pairing to be linear in its second
-argument. Each common nonzero coordinate contributes a
-coset of \(\mathsf U\cap K_1\) on the right. Write
+Write
 \(P_Z=\iint|\pa{W_Z(y)}{W_Z(y')}|^2\,d\Theta(y)\,d\Theta(y')\).
 For fixed \(y\) with \(u_0y\in K\), the inner product
 vanishes unless \(y'\in\mathsf U K_1u_0y\). That set of
@@ -121,8 +125,7 @@ For \(\phi=1\) or \(\phi(s)=\psi(\xi h(e_j,s e_j))\) put
 Only the first \(j\) pairs carry the diagonal change \(\Delta\).
 Write \(k^\Delta(y,y')=\pa{W_Z(y)}{W_Z(\Delta y')}\).
 
-We give the estimates for these integrals in a depth
-\(\alpha\) with \(\alpha=\bar\alpha\in R\cap(A_f^0)^\times\).
+Fix a depth \(\alpha\) with \(\alpha=\bar\alpha\in R\cap(A_f^0)^\times\).
 Size \(i\) means membership in \(\alpha^{-i}R\) in every
 entry, and \(L_\alpha=2/\operatorname{md}(\alpha)\).
 The two heads at this depth have the inverses of all
@@ -702,9 +705,9 @@ on the integer ring, differencing two vectors gives
 \]
 Indeed, after the substitution \(y'=y-u\), the
 integral in \(y\) is zero unless \(u\in J_a\).
-For a prescribed ideal \(J\), the (a)'s lie in
-at most \([\OO:J]\) cosets of the real inverse
-different, by the characters on \(\OO/J\).
+For a prescribed ideal \(J\), the possible \(a\) lie in
+at most \([\OO:J]\) cosets of the inverse different of the
+real field, by the characters on \(\OO/J\).
 Thus the absolute Fourier integral in the \(k\)
 independent variables is bounded by
 \(\zeta_E(m_f)\le1+2^{-n}\), by summing over the
@@ -903,8 +906,7 @@ isometry with last pivot \(t\), as proved after
 are \eqref{eq:real-pivot-recurrence}, \eqref{eq:real-band-bound} and
 \eqref{eq:real-band-bottom}.
 
-We first verify the mass normalization. The stabilizer
-of the enlarged lattice at \(N\) acts on the
+The stabilizer of the enlarged lattice at \(N\) acts on the
 distinguished nonzero vector in the dual residue
 representation. Section~\ref{sec:hermitian-spaces}
 identifies its defining congruence with fixation

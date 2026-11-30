@@ -108,8 +108,7 @@ the real periods satisfy
  \left|\int C_v(g)\overline{C'_v(\omega_v^{-1}(g\oplus1)\omega_v)}
           \,dg\right|\ge V_v q_*^{-20E_*}.
 \end{equation}
-Here are details of the estimate in this setting. Put
-\(T=E_*\log q_*\) and \(\epsilon=10^{-13}/T\).
+Put \(T=E_*\log q_*\) and \(\epsilon=10^{-13}/T\).
 The row identity of \(J\)-unitarity, for \(Z=g-1\), is
 \[
  2\Re Z_{ii}=-\sum_j|Z_{ij}|^2
@@ -182,36 +181,69 @@ The off-diagonal terms are bounded by
  \frac{10 S}{d_*}
    \prod_v \left(32\|\alpha_v\|^2\|\omega_v\|^2\right)^{A_*}V_v .
 \]
-For this estimate, unfold the rational translates on the quotient
-by \(U(Y_0)\). Their last columns are distinct rational vectors.
-Among translates with nonempty finite support, differences of
-last columns lie in \(\bar\pi^{b_1}\) times the moved lattice of
-\(Y_0\oplus\langle1\rangle\). Their real lengths are at least
-\(d_*^2\), since this lattice has first minimum at least the
-smaller of \(1\) and the first minimum of \(Y_0\).
-The identity translate has last column of length \(1\).
-The complex dimension of the column space is \(f(r+1)\).
-For a nonidentity last column of length \(\lambda\),
-the real decay and the preceding norm-ball estimate bound its
-integrated contribution by \(S L_\alpha(d_*/\lambda)^{A_*}\),
-where \(L_\alpha=\prod_v(32\|\alpha_v\|^2\|\omega_v\|^2)^{A_*}V_v\).
-For the real estimate, split the \(2A_*\)-moment of the
-operator decay into two \(A_*\)-moments. The first is bounded
-by the length of the last column divided by \(d_*\).
-The integral of the second is bounded by \(16^{A_*}V_v\) at
-each place. Indeed if \(\|B( u_0\oplus1)\|\le R\), every
-\(u\) with \(\|B(u\oplus1)\|\le R\) satisfies
-\(\|u_0^{-1}u\|\le R^2\), and the norm-ball packing estimate
-and dyadic summation give the bound uniformly in \(B\).
-The finite coset on the unfolded small group is a translate of
-\(K_{U(Y_0)}(\mathfrak b)\) and so has its exact volume.
-For completeness, divide the columns into shells
-\(2^{k-1}d_*^2\le\lambda<2^kd_*^2\), \(k\ge0\).
-Packing disjoint balls of radius \(d_*^2/2\) gives at most
-\((1+2^{k+1})^{2f(r+1)}\) columns in the \(k\)-th ball. Hence
-the sum of \((d_*/\lambda)^{A_*}\) is at most \(10/d_*\),
-using \(d_*\ge\max(f,20)\) and \(A_*\ge2f(r+1)+2\).
-This proves absolute unfolding and the stated error.
+In the rational unfolding the moved last column \(c(\zeta)\)
+determines a supported coset \(\zeta\), since the smaller group
+is the stabilizer of the last basis vector.
+The principal finite level makes the columns congruent modulo
+\(\bar\pi^{b_1}\) in the moved lattice of
+\(Y_0\oplus\langle1\rangle\).
+Its first minimum is at least the smaller of \(1\) and the
+first minimum at \(p\). By the lower bound on
+\(|\bar\pi^{b_1}|_v\) the columns are separated by \(d_*^2\).
+The identity column has one unit component at each infinite
+place. Thus \(\|c(1)\|^2=f\) in the combined Euclidean norm, and
+\[
+ \|c(\zeta)\|\ge d_*^2-\sqrt f\ge d_*^2/2
+          \qquad(\zeta\ne1).
+\]
+
+Write \(\lambda=\|c(\zeta)\|\) and \(g_v=B_v(u_v\oplus1)\)
+for the local matrices before the two real translations.
+Since \(\|g_v\|\ge1\) and \(\|g_v\|\ge\|c(\zeta)_v\|\),
+\[
+ \prod_v\|g_v\|\ge \max_v\|c(\zeta)_v\|
+                 \ge \lambda/\sqrt f\ge\lambda/d_*.
+\]
+The decay of \(C'_v\) at \(\alpha_v^{-1}g_v\omega_v\)
+uses exponent \(2A_*\). One half of that power gives the
+column factor \((d_*/\lambda)^{A_*}\). For the other half,
+take a maximal \(R^{-1}\)-separated collection in the slice
+\(\|B_v(u_v\oplus1)\|\le R\), with \(R\ge1\), using the
+ambient operator norm. In real dimension \(D_*=2(r+1)^2\)
+there are at most \((1+2R^2)^{D_*}\) centers by disjoint
+balls of radius \((2R)^{-1}\). Comparing a slice point
+with a center by multiplying by the inverse center
+puts their relative displacement in the unit neighborhood
+in \(U(Y_0)\). The slice volume is therefore bounded by
+\((1+2R^2)^{D_*}V_v\).
+Dyadic integration bounds the integral of
+\((2/\|g_v\|)^{A_*}\) by
+\[
+ \frac{2^{A_*}9^{D_*}}{1-2^{2D_*-A_*}}V_v
+       \le16^{A_*}V_v ,
+\]
+since \(A_*>4D_*\).
+Using \(\|g_v\|\le\|\alpha_v\|\|\omega_v\|
+\|\alpha_v^{-1}g_v\omega_v\|\) gives the stated factor
+\((32\|\alpha_v\|^2\|\omega_v\|^2)^{A_*}V_v\) per place.
+The finite slice has the volume of a coset of
+\(K_{U(Y_0)}(\mathfrak b)\), as in the identity term. Thus each coset
+contributes at most \(S(d_*/\lambda)^{A_*}\) times the product
+of the local factors after division by that finite volume.
+
+In real dimension \(n_c=2f(r+1)\), packing balls of radius
+\(d_*^2/2\) about the columns gives at most
+\((1+2^{j+1})^{n_c}\) with \(\lambda<2^j d_*^2\).
+The shells starting at \(d_*^2/2\) cover the nonidentity
+columns, so their factors satisfy
+\[
+ \sum_{\zeta\ne1}(d_*/\|c(\zeta)\|)^{A_*}
+ \le\frac{3^{n_c}(2/d_*)^{A_*}}{1-2^{n_c-A_*}}
+ \le\frac{16}{3d_*^2}\le\frac{10}{d_*}.
+\]
+The last bounds use \(d_*\ge\max(f,20)\) and
+\(A_*\ge n_c+2\). This establishes absolute unfolding and
+the stated off-diagonal error with the divided level volume.
 
 The period is zero by orthogonality. Insert
 \(\alpha=(u\oplus1)\omega\) and integrate against \(e(u)\).
@@ -472,7 +504,6 @@ Denote the composite of this map with \(D_1\) by \(r_0\).
 It is twist-independent and onto by the fixed-depth
 restriction argument.
 
-We give the coefficients in the start of the grid calculation.
 For a residue matrix tuple \(S=(S_e)_e\), write
 \(F_0(S)\) for the period \(\mathcal P_0\) of the two
 unweighted point descents from \(\Xi,\phi\).
@@ -774,8 +805,7 @@ corresponding values of \(\mathcal T\) is closed. Taking the limit on a
 set containing one fixed nonzero coordinate and any other
 coordinate gives a single coefficient for every triple.
 
-Here are the two applications of this calculation. Put
-\(A=V_{j,j}\), \(B=Z_{j,j}\), \(C'=Z_{j,j+1}\),
+Put \(A=V_{j,j}\), \(B=Z_{j,j}\), \(C'=Z_{j,j+1}\),
 \(C=V_{j+1,j}\), \(D=V_{j+1,j+1}\), and \(E'=Z_{j+1,j+1}\).
 There is a sign-preserving coordinate identification
 \(e:U(C')\to U(C)\): their ranks are \(r+(2j+1)t\) and their

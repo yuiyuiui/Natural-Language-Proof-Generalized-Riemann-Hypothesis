@@ -53,11 +53,20 @@ real-linearly independent lattice vectors of this size so
 that they form an \(E\)-basis. Such a selection exists
 because an \(E\)-subspace of dimension less than \(k\)
 has real span of dimension less than \(2fk\).
-At each \(\tau\in A\) evaluate the Weyl representation at
-\(\sum_j t_{\tau j}\tau(v_j)\) with \(t_{\tau j}\) roots of
-unity. The coordinates are integral in the transported
-lattice at every finite embedding. Each conjugate has
-vector length at most \(k(2fkN_1d)\) before evaluation.
+In the weight factor indexed by \(\tau\in A\), evaluate at
+\(z_\tau=\sum_j t_{\tau j}\bar\tau(v_j)\), with \(t_{\tau j}\)
+roots of unity. At a finite embedding \(\iota\), the Weyl
+transport uses \(h^{-1}\) at \(\iota\circ\bar\tau\), as in
+Section~\ref{sec:short-integral-columns}. In the one-row
+representation it sends evaluation at \(\iota(z_\tau)\) to
+evaluation at
+\[
+ \sum_j\iota(t_{\tau j})(h^{-1}v_j)_{\iota\circ\bar\tau}.
+\]
+The subscript denotes completion at the indicated embedding.
+The coordinates are integral since \(v_j\in L_h\) and roots of
+unity are units. Before evaluation, each conjugate has vector
+length at most \(k(2fkN_1d)\).
 Consequently any such tensor of evaluations has squared
 norm at most
 \[
@@ -224,11 +233,11 @@ using the transported Weyl lattices on \(X_0\).
 \subsection{The conjugate size of a lift}
 \label{sec:short-conjugate-size}
 
-For the arrow \(X_j\to X_{j+1}\), the Schur matrix
-is obtained by applying its polynomial differential
+For \(X_j\to X_{j+1}\), apply the polynomial differential
 operators at zero to the Taylor series at scale
-\(\bar\pi_g c_{\rm jet}\). Here \(c_{\rm jet}\) is the
-period normalization of Appendix~\ref{sec:theta-period}.
+\(\bar\pi_g c_{\rm jet}\) to obtain the Schur matrix. The factor
+\(c_{\rm jet}\) is the period normalization of
+Appendix~\ref{sec:theta-period}.
 The diagram uses the columns having height at most
 \(n_j\). A full-height column on the source acts by a
 determinant, and the determinant powers of the two

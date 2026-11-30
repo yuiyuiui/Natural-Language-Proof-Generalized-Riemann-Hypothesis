@@ -272,7 +272,7 @@ It is trivial on the decomposition groups at \(v\mid\ell\).
 For a choice of tame generators \(\tau_v\) at \(v\in Q_\iota\),
 \(\sum_{v\in Q_\iota}v_\ell(\psi_j(\tau_v)-1)\le c_\ell\).
 
-For each \(i\) there are a cyclotomically trivial
+For each \(i\), there exist a cyclotomically trivial
 \(\gamma_i\in G_E\) and a scalar \(s_i\in\overline{\Q}_\ell\).
 Over any sufficiently large finite coefficient ring \(O\), there
 is a lattice \(T_i\) in \(R_i\) on which each
@@ -448,8 +448,8 @@ have \(h_P(\tau_P)=1\), are anticyclotomic, and satisfy
  N P\equiv1\pmod{\ell^{N'}},\qquad
  h_R(\varphi_P)=\mathbf 1_{R=P_0}\ (P\ne P_0).
 \]
-Here \(N P=\#\F_P\). The helper Frobenius
-\(\varphi_{P_0}\) lies in a prescribed neighborhood of \(z\).
+Here \(N P=\#\F_P\). The Frobenius \(\varphi_{P_0}\) at the initial
+prime lies in a prescribed neighborhood of \(z\).
 The slope \(u_{P,i}\in O\) gives the two relations
 \begin{equation}\label{eq:fit-ties}
  c(\tau_P)=u_{P,i}c(\varphi_P),\qquad
@@ -461,8 +461,8 @@ Let \(X_i(J,a)\) be the continuous cocycles modulo \(a\)
 unramified off \(S\cup J\cup\bar J\), satisfying \(L_i\),
 the ties, and \(c(\gamma_i)=0\).
 
-A helper pencil with \(J=\{P_0\}\) and zero slopes is
-obtained by class field theory and Chebotarev. Choose a
+A pencil with \(J=\{P_0\}\) and zero slopes is obtained by
+class field theory and Chebotarev. Choose a
 finite conjugation-invariant set \(S'\) containing the
 places over \(\ell\) so that the \(S'\)-ideal class group
 is trivial, keeping \(w,\bar w\) outside \(S'\).
@@ -646,10 +646,10 @@ are constant, with \(g,g^c\in U\) and all old
 character values constant. Each old character \(h_R\)
 vanishes on \(H\), and takes the value
 \(\mathbf 1_{R=P_0}\) on \(z_0\). To find a new place
-in this neighborhood, use the helper construction
-with the additional requirement that the new
-character be zero on the full decomposition groups
-at all old nonhelper places. Include these places,
+in this neighborhood, repeat the one-prime construction
+with the additional requirement that the new character
+vanish on the full decomposition groups at all earlier
+places other than \(P_0\). Include these places,
 their conjugates and those above \(\ell\) in the set
 used to kill the class group, and choose the remaining
 class-group representatives away from the excluded
@@ -775,7 +775,7 @@ for the size of a pencil with
              \quad\text{for every }i .
 \end{equation}
 Indeed, induct on the length of \(O/a\), starting with the
-unit ideal and a helper pencil. Write the next divisor as
+unit ideal and the one-prime pencil. Write the next divisor as
 \(\varpi a\), with \(\varpi\) a uniformizer of \(O\).
 Restrict to pencils with the bounds at \(a\) and with
 \(|J|+\sum_i\length_O X_i(J,\varpi a)\) below a uniform
@@ -1284,7 +1284,7 @@ The identity
 \]
 bounds its difference from one by
 \(v_\ell(Nw-1)\le c_\ell\). This supplies the marked
-value-family bound used to select the helper prime.
+value-family bound used to select \(P_0\).
 Since \(q_I\) is an \(\ell\)-adic unit, for exact support
 \(I\) a bound
 \[
@@ -1303,27 +1303,26 @@ Take all the finitely many rows and the families
 Let \(B_i'\) be the normalized length allowance in
 \eqref{eq:fit-local-length}, so \(B_i'\le10f n_i c_\ell\).
 Choose \(\delta_0>0\) with \((8J_0+2)\delta_0<c_\ell\).
-Take the helper Frobenius sufficiently close to the
-marked generator that its two row matrices agree
-modulo \(\ell^M\) with those at the marked pair.
-All the finitely many auxiliary characters satisfy
-the same difference-from-one bound \(c_\ell\) at the
-helper, by continuity.
+Take the Frobenius at \(P_0\) close enough to the marked
+generator that its two row matrices agree modulo \(\ell^M\)
+with those at the marked pair. By continuity, all the
+finitely many auxiliary characters satisfy the same
+difference-from-one bound \(c_\ell\) at \(P_0\).
 
 On the line for row \(i\), put \(Y_{P_0}=U\) and
 \(Y_P=1+u_{P,i}(U-1)\) at the other primes. On each
 value line put \(Y_{P_0}=U\) and \(Y_P=1\) elsewhere.
-At \(U=1\) the tied row polynomial with the helper
-tie omitted has valuation at most \(B_i'\) by
+At \(U=1\) the tied row polynomial with the \(P_0\)-tie
+omitted has valuation at most \(B_i'\) by
 \eqref{eq:fit-tied-length} and the determinant bound
-for dropping the helper tie. For a value polynomial
-use initially only the helper modulus. The insertion
+for dropping that tie. For a value polynomial use
+initially only the modulus at \(P_0\). The insertion
 estimate at \(U=1\) bounds its valuation by
 \(v_\ell V_k(\varnothing,1)+8c_\ell\).
 
 Use the one-variable specialization with the monic
 characteristic polynomials of the two inverse row
-matrices at each nonhelper prime and the monic linear
+matrices at each prime other than \(P_0\) and the monic linear
 polynomials whose roots are the auxiliary Frobenius
 values and their inverses. Their total degrees are
 uniformly bounded because \(|J|\le J_0\). Thus one may
@@ -1335,7 +1334,7 @@ Section~\ref{sec:fit-specialization}. Take the resulting
 \(Y_P^{\ell^{N'}}=1\bmod\ell^M\), by the binomial
 identity used in the specialization.
 
-At a nonhelper prime the row loss comes from the relation
+At a prime other than \(P_0\) the row loss comes from the relation
 \[
  (U\rho_i(\varphi_P)-1)c(\tau_P)
                =(Y_P-1)c(\varphi_P).
@@ -1351,7 +1350,8 @@ elements gives the other determinant. Smith normal form
 bounds their normalized contributions by their valuations.
 The monic tests therefore give a total row loss of at
 most \(2J_0\delta_0\). On a value line the character
-takes value \(U\) at each nonhelper Frobenius. The linear
+takes value \(U\) at each Frobenius away from \(P_0\) in the
+pencil. The linear
 tests bound the cost of inserting the other primes by
 \(8J_0\delta_0\). At the resulting line points the bounds
 for the untied rows and for the values at the full modulus

@@ -2,12 +2,10 @@
 \label{sec:seesaw}
 \label{page:seesaw}
 
-The short-form estimate uses a sum over the definite spaces \(X_j\)
-to evaluate the lifts defined on the \(Y_j\). We keep the source
-lattices, the weight of each jet and the factor at \(N\) in this
-change of expression. A twist can change the coefficients of the
-sum, but the integral comparisons will use the same source module
-for every twist.
+For the short-form estimate, a sum over the definite spaces \(X_j\)
+evaluates the lifts on \(Y_j\) with their original source lattices,
+jet weights and factor at \(N\). The coefficients may vary with the
+twist. The integral comparisons use the same source module throughout.
 
 \subsection{The joint highest vectors}
 
@@ -159,19 +157,34 @@ submodule by taking orthogonal complements on the finite
 dimensional compact isotypic spaces. Each irreducible summand
 therefore has the stated partner on the other group. Schur
 orthogonality gives the coefficient idempotent as projection
-onto its chosen line in each copy of the series. In fact, for
-the idempotent \(E\) of the unit vector \(e\) in \(\pi\), the
-convolution \(E*\delta_g*E\) is \(\langle\pi(g)e,e\rangle E\).
-Thus any unit vector in the range in a unitary representation
-generates a copy of \(\pi\) with that coefficient. Applying the
-idempotent to \(q_\infty\) preserves the partner's compact highest
-weight. By construction this is the weight of the lowest compact
-type, which has multiplicity one in the partner series. The
-other idempotent thus fixes this vector. This proves
-\eqref{eq:seesaw-projectors} in both directions.
+onto its chosen line in each copy of the series. For a unit
+vector \(e\) in \(\pi\), put \(c_\pi(g)=\langle e,\pi(g)e\rangle\).
+With the formal degree \(d_\pi\), the weight in the integrated
+right translation of Section~\ref{sec:spanning} is
+\(E(z)=d_\pi\overline{c_\pi(z)}\). This is the weight
+\(d_\pi c_\pi(z^{-1})\) in the right convolution of
+Appendix~\ref{app:real-cell}. With the inner product linear in
+the second variable, \(P_ev=e\langle e,v\rangle\), so
+\(P_e\pi(g)P_e=\langle e,\pi(g)e\rangle P_e\).
+Schur orthogonality in the convolution gives
+\[
+ E*\delta_g*E=\langle e,\pi(g)e\rangle E .
+\]
+Thus a unit vector fixed by the idempotent has coefficient
+\(c_\pi\) and generates a copy of \(\pi\).
 
-We give the convergence argument for inserting the two
-idempotents. One may use, in a Schr\"odinger realization,
+The two projections \(P_-=\omega(E_j^\vee)\) and
+\(P_+=\omega(E_{j+1})\) commute. In each paired summand
+\(P_-q_\infty\) is still a target compact highest vector of
+the weight constructed above, since \(P_-\) commutes with
+the target compact group. The corresponding lowest compact
+type occurs once, and \(P_+\) fixes its highest line.
+Thus \(P_+P_-q_\infty=P_-q_\infty\). In the reverse direction
+the source highest line in the dual series gives
+\(P_-P_+q_\infty=P_+q_\infty\). This proves
+\eqref{eq:seesaw-projectors}.
+
+For convergence in a Schr\"odinger realization, use
 the norm of the coefficient of the unit Gaussian against
 all its Heisenberg translates, integrated over phase space.
 The inverse coefficient transform recovers the vector in
@@ -395,31 +408,25 @@ majorant used to unfold \eqref{eq:unfold}.
 
 \subsection{The finite sum in an unfolded period}
 
-We record the normalization of the finite orbit sum. For a
-graded \(Y_j\) let \(B_j\) be the product of its definite
+For a graded \(Y_j\), let \(B_j\) be the product of its definite
 group with the upper unitriangular group of its graded
 string. Let \(S_j=B_j(\A_f)\) and \(J_j=K_j(\vartheta)\).
 Suppose \(A_j\) is compact open containing \(J_j\), and a
 compact set \(D_j'\) meets each \(S_j\)-orbit of finite points
 which can contribute. Choose one \(xJ_j\) from this set
-per orbit and form the union \(T_j\) of their
-\(S_j\cap A_j\)-orbits. This is a finite set since
-\(A_jD_j'\) is compact. The number of cosets of \(S_j\cap A_j\)
-that carry a given point of \(T_j\) back into \(T_j\) is
+per orbit and take the union \(T_j\) of their \(H_j\)-orbits,
+where \(H_j=S_j\cap A_j\). This set is finite by compactness.
+The group \(S_j\) is unimodular: the determinant of the
+unitary Levi on the Lie algebra of the unipotent radical is
+a rational character over \(E^+\), hence is trivial.
+Give \(H_j\) volume one. For \(Q_x=S_j\cap xJ_jx^{-1}\), the
+elements taking \(xJ_j\) into \(T_j\) are \(H_jQ_x\), of volume
 \[
- \mu(xJ_j)=
- [S_j\cap xJ_jx^{-1}:S_j\cap xJ_jx^{-1}\cap A_j].
+ \mu(xJ_j)=[Q_x:Q_x\cap A_j].
 \]
-If every element of \(xJ_jx^{-1}\) has its \(q^e\)-th power
-in \(A_j\) for some fixed \(e\), this index divides a
-power of \(q\). In fact the finite quotient of the
-stabilizer by the normal core has exponent dividing \(q^e\).
-Every prime dividing its order divides \(q\), by Cauchy's
-theorem.
-
-Give \(S_j\cap A_j\) volume one in \(S_j\).
-The average of \(\mathbf 1_{T_j}/\mu\) along any contributing
-orbit is one. For the product of a generic coefficient
+Starting at any other point of its \(S_j\)-orbit right
+translates this set and preserves its volume. Thus
+\(\mathbf 1_{T_j}/\mu\) has average one on a contributing orbit. For the product of a generic coefficient
 and an automorphic test function, first disintegrate the
 integral over \(B_j(E^+)\backslash U(Y_j)(\A)\) through
 \(B_j(\A)\backslash U(Y_j)(\A)\). A nonnegative cutoff
@@ -442,136 +449,276 @@ the period gives integrability of the separated real
 factor against its cutoff. If all those factors are
 zero the period is zero as well.
 
-For these cuts, take \(A_0=K(g)\), and at later stages
-take the full lattice stabilizers \(A_j\).
-The initial Poincaré support is \(B_0(\A_f)K(g)\) in the
-finite frame. This follows by unfolding its defining
-periodization on the grade-zero subgroup: a finite
-term can enter \(K(g)\) only after left translation by
-the frame stabilizer. At the later stages the finite
-cosets are controlled by the pivots of the string
-flag in an integral adapted basis. Write \(s=m-1-j\)
-for its length and \(\beta_i\) for the diagonal
-pivots. Relative to the reference pivots
+For these cuts take \(A_0=K(g)\) and, at later stages, let \(A_j\)
+be the stabilizer of the reference lattice \(\Lambda_j\). We show
+that the initial and intermediate coefficients have finite support
+modulo the indicated Bessel groups. The initial Poincar\'e sum is
+supported on orbits meeting \(K(g)\), by the finite support in its
+periodization. At an intermediate stage put \(s=m-1-j\), let
+\(V_j^{\rm str}\) be the string, and write its original basis as
+\(e_{s,i}\), \(0\le i<s\). The Bessel group contains the unitary
+matrices whose difference from the identity strictly raises grades.
+Together with the definite group acting trivially on the string,
+these matrices give \(B_j\).
+
+Put \(c_{\rm st}=-(j_E g\varpi)^{-1}\in E^+\). For \(s\ge1\) the map
+\(T\colon Y_j\to Y_{j+1}\) kills \(X_j\) and the last string
+vector. On the surviving string vectors it lowers the grade by
+one and sends each string position to the same position of the
+shorter string. Its coefficients in the original basis are
+\(1,-Nc_{\rm st},c_{\rm st}\) in the positive, zero and negative
+source grades for odd \(s\), and \(c_{\rm st},1\) in the positive
+and negative source grades for even \(s\).
+
+Consider a nonzero finite zero term for this arrow. In the
+self-dual Hom vacuum lattice \(\mathcal H\), the inclusion datum
+is a sum of translates of the vacuum by elements of
+\(\bar b_0^{-1}\mathcal H\). Here the ideal of \(b_0\) is that of
+\(\overline{\alpha/a_f}\) times \(\mathfrak q\): the latter factor
+adds one at each chosen twist place. This is the finite additive
+expansion of the inclusion indicator. Its terms are fixed by
+\(b_0\mathcal H\), by the Heisenberg commutator and vacuum
+invariance. If \(a\) is the Hom isometry of the two finite points,
+the moved test is fixed by \(M=b_0a\mathcal H\), whose dual is
+\(\bar b_0^{-1}a\mathcal H\).
+Let \(I\) be the Hom space of strictly positive degree. At the
+zero coordinate, Heisenberg translation by \(u\in I\) acts by the
+trivial modulation. Its quadratic phase is trivial as well:
+\(u^*u\) strictly raises grades and has trace zero. Commuting
+\(u\in I\cap M\) past the frequency \(\alpha^{-1}T\) shows that
+this frequency annihilates \(I\cap M\). Testing all integral
+multiples of \(u\) makes the pairing integral. The intersection
+\(I\cap M\) is saturated in \(M\), so its integral functional
+extends by a lattice complement. Perfect duality on \(M\) gives
+a representative in \(\bar b_0^{-1}a\mathcal H\) agreeing on \(I\).
+At a split pair this duality pairs the two conjugate factors.
+Since opposite grades pair, in rational coordinates the result is
+a map \(W'\) between the two moved lattices such that
+\(W'-(\bar b_0/\alpha)T\) has degree at least zero.
+
+To grade the two lattices within their Bessel orbits, take a local
+basis \(B\) of a moved self-dual lattice adapted to the decreasing
+grade filtration, extending bases at the successive saturated
+intersections. Its degree-zero part \(D_0\) is
+invertible and \(BD_0^{-1}-1\) strictly raises grades. Write
+\(G=B^*JB\) and \(G_0=D_0^*JD_0\), where \(J\) is the rational
+Gram matrix for the relevant space. With the grades on one axis
+reversed, \(G\) is block triangular with diagonal blocks the
+opposite-grade pairings of \(G_0\). The integrality of \(G,G^{-1}\)
+therefore makes \(G_0\) integral and unimodular. The matrix
+\(E_0=G_0^{-1}G-1\) is integral, \(G_0\)-self-adjoint and strictly
+grade-raising. Choose a local integral \(\lambda\) of trace one.
+At a split pair one can use \((1,0)\). At an unramified place
+surjectivity of the residue trace gives an integral element
+whose trace is a unit, so it can be divided by that trace.
+This also applies in residue characteristic two. For \(C=1-\lambda E_0\) one has
 \[
- u_j\quad(s\ \text{odd}),\qquad
- u_j a_f^{-1},\ u_j\bar a_f
-       \quad(s\ \text{even, first and second halves}),
+ G_0^{-1}C^*GC
+   =(1-\bar\lambda E_0)(1+E_0)(1-\lambda E_0)
+   =1+(\lambda\bar\lambda-1)E_0^2+\lambda\bar\lambda E_0^3.
 \]
-their valuation differences are zero off the twist
-places and their conjugates, and are in \([-j,j]\)
-at those places. We give the finite comparison used
-for this statement.
+The correction is integral and invertible, and at least doubles
+the smallest degree of the error. Repeating gives an integral
+unitriangular \(H\) with \(H^*GH=G_0\).
+Thus \(BHD_0^{-1}\) is a unitary map from the graded lattice to
+the moved one and belongs to the Bessel group. These choices are
+the identity where the original lattice is already the standard
+graded lattice, hence at almost all places.
 
-Let \(c_{\rm st}=-(j_E g\varpi)^{-1}\in E^+\).
-The string evaluation \(T\colon Y_j\to Y_{j+1}\) kills \(X_j\),
-sends each string position to the same position of the
-shorter string, and has coefficients \(1,-Nc_{\rm st},
-c_{\rm st}\) in positive, zero and negative grade for
-odd \(s\), and \(c_{\rm st},1\) in positive and negative
-grade for even \(s\). It lowers grade by one.
-The finite datum is fixed by translations by
-\(b_0\widehat{\OO}_E^{\dim Y_j\dim Y_{j+1}}\), where
-the valuations of \(b_0\) are those of \(\overline{\alpha/a_f}\)
-with one extra at each chosen twist place.
-This follows by expanding the residue delta in its
-finite additive characters and applying the vacuum
-translation rule. For a translate of this datum,
-nonvanishing of the zero term at \(T\) forces the
-frequency to agree in the negative-degree entries
-with an integral matrix in the two moved frames,
-after multiplication by \(\bar b_0/\alpha\).
-Indeed, the invariant translations in the complementary
-isotropic space annihilate every other frequency by the
-orthogonality of characters on its integral lattice.
-Equivalently there is \(W'=X'\! L X^{-1}\) with \(L\)
-integral in the two finite frames \(X,X'\), and
-\(W'_{ba}=(\bar b_0/\alpha)T_{ba}\) when the target grade
-is less than the source grade. If \(B,B'\) are the
-two adapted bases, the matrix
+Let \(r,r'\) carry the moved lattices to graded lattices \(L_j,L_{j+1}\).
+Their degree-zero actions fix the string
+and preserve the definite part. As \(T\) kills the definite
+part, the degree-\(-1\) component of \(r'W'r^{-1}\) is
 \[
- (B')^{-1}W'J^{-1} B^{-*}
-    =((B')^{-1}X')L(B^{-1}X)^*
+ \sum_d P'_{d-1}r'W'r^{-1}P_d=(\bar b_0/\alpha)T ,
 \]
-is integral. Its \((i,s-1-i)\)-entry is the single
-negative-degree comparison involving \(T_{ii}\).
-Writing \(T_{ii}=c_iJ_{i,s-1-i}\) gives
-\(v_w(\beta'_i)\le
-v_w(\bar b_0c_i/(\alpha\bar\beta_{s-1-i}))\).
-Here \(c_i=1\) or \(c_{\rm st}\), and \(c_{\rm st}\)
-has the valuations of \(a_f\bar a_f\).
-Subtracting the reference values gives the upper
-bound on the next deviations, with an extra one
-only at the conjugate twist places. Pairing opposite
-pivots in the integral Hermitian lattice gives the
-lower bound from this upper bound since their
-valuation sum is nonnegative.
+where \(P_d,P_d'\) are grade projections. This is an integral map
+between the graded lattices, because every projection in the sum
+preserves the relevant lattice. Put
+\(L_j^-=L_j\cap V_j^{\rm str}\) and
+\(L_j^+=\operatorname{pr}_{V_j^{\rm str}}L_j\), and use the same
+notation for the reference lattice. With \(\#\) denoting Hermitian
+duality on the string, \((L_j^+)^\#=L_j^-\) by self-duality of
+\(L_j\), and \((L_j^-)^\#=L_j^+\) by biduality. Set
+\(\varpi_{\mathfrak q}=b_0/\overline{\alpha/a_f}\).
+Its ideal is \(\mathfrak q\), and the degree-\(-1\) comparison
+gives
+\[
+ (\overline{\varpi_{\mathfrak q}}/a_f)T L_j^+
+    \ \subseteq\ L_{j+1}^- .
+\]
 
-The exception to that last assertion is at the middle
-pivot of an odd string over \(N\), where the sum can
-be \(-1\) because of the factor \(-N\) in the form.
-In this case put the given first-half pivots, including
-the middle one, into a diagonal frame at \(w\mid\pi_N\).
-Use the identity on the definite block and inverse
-conjugate pivots on the opposite positions. At the
-conjugate place take the Gram dual. The equality of
-the middle sum to \(-1\) makes this frame have the
-given upper-half pivot valuations at both places.
-Two frames with these same valuations differ by the
-left Bessel group and the right integral stabilizer.
-The new frame commutes with the definite maximal
-compact group there. Hence the central translation
-at \(w\) used in \(R_N\) acts trivially on this
-coefficient, by equivariance of the zero term and
-unramifiedness of the determinant characters at \(N\).
-The factor \(1-z_w\) in \(R_N\) kills it, excluding
-this exception for a nonzero period.
+To compute the reference shift, use the string basis
+\[
+ e_{s,i}^{\flat}=
+ \begin{cases}
+ c_{\rm st}^{\,i-\lfloor s/2\rfloor}e_{s,i},&2i<s,\\
+ -N c_{\rm st}^{\,i-\lfloor(s-1)/2\rfloor}e_{s,i},&2i\ge s .
+ \end{cases}
+\]
+The given coefficients of \(T\) send \(e_{s,i}^{\flat}\) to
+\(e_{s-1,i}^{\flat}\) for \(i<s-1\). In particular, when an odd
+string has length at least three, the coefficient \(-Nc_{\rm st}\)
+takes its middle vector to the first vector of the second
+half of the even string in this basis.
+For \(s=2u\) and \(s=2u+1\), the definition in
+Section~\ref{sec:hermitian-spaces} gives
+\(u_j=(a_f/\bar a_f)^{u+1}\), since \(m-j=s+1\).
+At even length the original multipliers are \(u_j/a_f\) and
+\(u_j\bar a_f\). At odd length they are \(u_j\). The glued column
+contributes \(u_jz/N\) to the middle projection, while its
+nonzero definite component keeps it out of the intersection.
+Also \(j_E\varpi\) generates the relative different and
+\(\beta_g\bar\beta_g\) has ideal \((g)\), so \(c_{\rm st}\) and
+\(a_f\bar a_f\) generate the same local ideals. Substitution
+gives the coordinate ideals in the displayed basis
+\[
+ \begin{aligned}
+  (\Lambda_j^-)_i&=a_f^{s-i}\bar a_f^{-1-i}
+          N^{-\mathbf1_{2i\ge s}}\widehat{\OO}_E,\\
+  (\Lambda_j^+)_i&=a_f^{s-i}\bar a_f^{-1-i}
+          N^{-\mathbf1_{2i+1\ge s}}\widehat{\OO}_E .
+ \end{aligned}
+\]
+For \(i<s-1\) the test \(2i+1\ge s\) is the test \(2i\ge s-1\)
+on the shorter string, and the other factor changes by \(a_f\).
+Hence \(T\Lambda_j^+=a_f\Lambda_{j+1}^-\), including the
+zero string when \(s=1\).
 
-For the orbit assertion about frames, first multiply
-the pivots by local units to make equal the diagonal
-pivots of the upper-half strings. Their integral
-primitive columns then have the same Gram matrix.
-Over the residue field an isometry between them
-extends by splitting the nondegenerate part and
-choosing duals to the radical. For lifting modulo
-higher powers, solve the linear correction preserving
-the Gram matrix on these columns, then extend the
-correction to the full frame. The equation for its
-Hermitian part is solved using an integral trace-one
-element. The skew part extends the prescribed values
-on the primitive columns because they are a direct
-summand. This works over the unramified quadratic
-extension including at two, and at a split pair by
-extending the columns on one factor and the paired
-covectors on the other. Completing the resulting
-local isometries gives the required Bessel orbit.
+Induct on the intermediate stage, using the representative
+with lattice \(\Lambda_0\) for the first source. A nonzero next
+coefficient has a point of the preceding integration where
+both the incoming coefficient and the finite slice are nonzero.
+For the source use the inductive upper inclusion
+\(\varpi_{\mathfrak q}^{\,j} L_j^-\subseteq\Lambda_j^-\).
+Its dual is
+\(\overline{\varpi_{\mathfrak q}}^{\,j}\Lambda_j^+
+ \subseteq L_j^+\).
+Apply the degree-\(-1\) comparison and the reference shift,
+and dualize on the target, to obtain
+\[
+ \overline{\varpi_{\mathfrak q}}^{\,j+1}\Lambda_{j+1}^-
+      \subseteq L_{j+1}^-,
+ \qquad
+ \varpi_{\mathfrak q}^{\,j+1} L_{j+1}^+
+      \subseteq\Lambda_{j+1}^+ .
+\]
+The target can be any graded representative of its orbit. These
+are the required lower and upper inclusions for the string
+intersection wherever \(\Lambda_{j+1}^+=\Lambda_{j+1}^-\).
 
-Thus \(D_j'\) can consist of one integral-stabilizer
-coset for each realized vector of deviations, with
-the representative supported at the twist places
-and their conjugates. The finite group of reduction
-at each such place has principal kernel pro-\(p\)
-for the rational prime \(p\) below it. On conjugating
-by a fixed representative, sufficiently high powers
-of \(p\) take this kernel into \(A_j\). Therefore the
-weights \(1/\mu\) have denominators supported on
-\(q=\prod_{w\mid\mathfrak q}Nw\).
-When \(\mathfrak q=1\), the cut has \(D_j'=A_j\),
-\(\mu=1\), and at most \(C_{\rm cut}=g^{fn_m^2}\)
-cosets. This follows from the order of the quotient
-by the marked reduction kernel in rank at most \(n_m\).
+At a place above \(N\) on an odd string,
+\(\varpi_{\mathfrak q}\) is a unit and
+\(\Lambda_{j+1}^+/\Lambda_{j+1}^-\) is one residue line.
+A failure of the upper inclusion for the intersection forces
+\(L_{j+1}^-=L_{j+1}^+=\Lambda_{j+1}^+\) there. The two moved
+lattices on the conjugate halves are dual, so intersection and
+projection also agree on the other half. This equality splits the
+moved lattice into its definite and string parts at the pair.
+At this even stage let \(Z\) act by the norm-one scalar \(z_w\)
+of \(R_N\) on the definite part and by one on the string.
+For the graded finite point \(x_*\) the element
+\(x_*^{-1}Zx_*\) belongs to \(J_{j+1}\): it preserves the
+lattice at this pair, and is one at every marked or twist place.
+Consequently the last finite test of the paired evaluation
+in Section~\ref{sec:paired-arrow-evaluation}, after transport
+to \(x_*\), is fixed by \(Z\). This operation fixes the string
+frequency and the removed line and preserves the measures of
+the positive-degree spaces. The zero-term covariance thus
+gives invariance under the corresponding scalar on the last
+definite group. The earlier definite arrows intertwine the same
+scalar on their two groups, since simultaneous scalar
+translation acts trivially on Hom and the determinant
+characters are unramified at \(N\). The resulting functional
+\(F\) on source columns satisfies \(F\rho(z_w)=F\).
+It vanishes on \(C_N=R_N C\) because the scalar translations
+commute. The calculation holds for definite Levi translates,
+which commute with \(Z\). The unipotent action multiplies the
+coefficient by its character. The entire orbit
+therefore gives zero, excluding the extra residue line.
+We have proved for each intermediate contributing orbit that
+\[
+ \overline{\varpi_{\mathfrak q}}^{\,j}\Lambda_j^-
+ \ \subseteq\ L_j^-\ \subseteq\
+ \varpi_{\mathfrak q}^{-j}\Lambda_j^- .
+\]
+
+These inclusions give finitely many string intersections, with
+the reference intersection off the twist pairs. To pass to
+orbits, two graded self-dual lattices with the same string
+intersection can be identified by a local isometry fixing
+the string pointwise. Indeed, the common intersection is
+primitive in each full lattice. At an unramified place, reduce
+the frames and split off a nondegenerate complement to their
+radicals. In its orthogonal complement, choose dual vectors
+for the radical and make the dual span isotropic by a
+trace-one correction to its Gram matrix. Match the resulting
+hyperbolic pairs, then extend to their complements, whose
+nondegenerate Hermitian forms over the residue field are
+determined by rank. At a split pair, the frames specify a subspace and a
+space of covectors in one factor. The pairing on these frames
+agrees. Extend on the kernel of evaluation by the covectors,
+then choose corresponding lifts of a complementary quotient
+basis. This gives an invertible map on one factor and its dual
+on the other. In either case lift the residue isometry using
+bases completed from the prescribed columns, so the columns
+agree exactly. At order \(a\), write the Gram error as
+\(\pi_w^a E\) for a uniformizer \(\pi_w\) of the fixed field.
+Its block on the prescribed columns is zero. In these bases
+solve \(U+U^*=-E\bmod\pi_w\) with the prescribed columns of
+\(U\) zero, taking the opposite rectangular block from \(E\)
+and the complementary diagonal block using a trace-one element.
+Multiplying \(U\) by the inverse of the current Gram matrix
+gives the first-order change of basis fixing the columns.
+Iteration converges to an integral isometry. In rational
+coordinates this isometry fixes the entire string and hence
+acts on the definite part. The local comparisons can be
+chosen integral at almost all places.
+
+We can therefore take \(D_j'\) to be a finite union of
+\(A_j\)-cosets, with their anchors supported only at the twist
+pairs. At stage zero take \(A_0\). On the final definite
+group, the Bessel group is the whole group and the identity
+suffices as an anchor. For \(x\) in such a cut, \(x\) is
+integral away from the twist pairs (in \(A_0\) at stage zero).
+At a twist pair \(J_j\) is contained in the first principal
+congruence subgroup. A sufficiently deep principal subgroup
+is conjugated by \(x\) into \(A_j\). Its quotient in the first
+principal subgroup has residue characteristic power order, by
+the successive additive matrix quotients. Conjugate the
+stabilizer in \(\mu(xJ_j)\) back by \(x^{-1}\) and reduce it in
+the product of these finite quotients. The kernel is contained
+in the intersection with \(A_j\) in the original coordinates,
+so \(1/\mu\) has denominator supported on the primes dividing
+\(q=\operatorname N\mathfrak q\). When \(\mathfrak q=1\),
+\(D_j'=A_j\), \(\mu=1\), and the number of classes in the cut is
+at most \(C_{\rm cut}=g^{fn_m^2}\) by marked reduction in
+rank at most \(n_m\).
 
 \subsection{Pairing two consecutive arrows}
+\label{sec:paired-arrow-evaluation}
 
 Consider the two arrows out of \(Y_j\) for even \(j\).
 The first finite Hom space is taken to its adjoint
 with the first target form negated. Let \(T,T'\) be
 the two string maps. In the resulting sum of target
 spaces the frequency is \((T^*,T')\).
-Direct evaluation on the antidiagonal strings gives
-\(-TT^*+(T')^*T'=0\); both products are the shift
-by two positions with the same coefficient at each
-position, including the middle factors \(-N\).
+For string lengths \(2u+1,2u,2u-1\), taking the adjoint
+with the antidiagonal Gram matrices increases the index by
+one. The coefficients of \(T^*\) are \(c_{\rm st},1\) on
+the two halves of the middle string. Those of \((T')^*\)
+are \(1,-Nc_{\rm st},c_{\rm st}\) before, at, and after
+the middle of the last string. Hence, for \(0\le i<2u\),
+\[
+ TT^*e_{2u,i}=(T')^*T'e_{2u,i}=
+ \begin{cases}
+ -Nc_{\rm st}^2e_{2u,u},&i=u-1,\\
+ c_{\rm st}e_{2u,i+1},&i<2u-1,\ i\ne u-1,\\
+ 0,&i=2u-1.
+ \end{cases}
+\]
+The shift by one position lowers the grade by two, and
+\(-TT^*+(T')^*T'=0\).
 The adjoint in the first component preserves degree,
 since the forms pair opposite grades.
 The product of the two theta evaluations is the theta
@@ -841,19 +988,53 @@ The coefficients are integral at embeddings over
 all primes not dividing \(q\), including those over
 \(g\) and \(N\).
 
-Finally, the entire tensor sum is invariant under
-the source stabilizers at each \(X_j\) with the
-last group element fixed to one. Before the
-evaluation this follows by permuting \(T_j\) and
-preserving its orbit multiplicities. The finite
-evaluation intertwines the two actions by the
-compatibility of its adjoint with the definite
-block and the zero-term determinant calculation.
-This invariance belongs to the sum of tensors.
-In the resulting iterated integral we may sum
-over the finite classes of the \(X_j\) at the
-specified column levels. The level-volume factors
-cancel and the class stabilizers are trivial.
+We verify that the definite column levels act on the weighted
+cuts. For \(j<m\) let \(L_X\) be the standard lattice of \(X_j\)
+and let \(D_\lambda\) multiply its last coordinate by \(\lambda\).
+For an odd string the glued column is
+\(\bar\pi_N^{-1}e+u_jz/N\), beside \(u_jz\).
+A linear combination with coefficients \(b,c\) has string
+component zero exactly when \(b/N+c=0\). It follows that
+\[
+ \operatorname{pr}_{X_j}\Lambda_j=D_{\bar\pi_N^{-1}}L_X,
+ \qquad \Lambda_j\cap X_j=D_{\pi_N}L_X .
+\]
+For \(a\in K_j^X\), the last row of \(a-1\) is divisible by
+\(\pi_N\). The same holds for \(a^{-1}=a^*\), so the last
+column of \(a-1\) is divisible by \(\bar\pi_N\), and its last
+diagonal entry by \(N\). Thus
+\[
+ D_{\pi_N^{-1}}(a-1)D_{\bar\pi_N^{-1}}\in\End_{\widehat{\OO}_E}(L_X).
+\]
+The difference of the Levi extension \(\tilde a\) from the
+identity is \((a-1)\operatorname{pr}_{X_j}\). It maps the
+reference lattice into \(\Lambda_j\cap X_j\) by the displayed
+test, as does the difference for the inverse. This proves
+preservation of \(\Lambda_j\) at \(N\).
+For even strings the projection and intersection on \(X_j\)
+both give \(L_X\), as they do away from \(N\). At the marked places the glued basis has
+unit denominators relative to the split definite and string
+lattices, so the principal congruence on \(X_j\) gives the
+principal congruence on \(\Lambda_j\). Therefore \(\tilde a\)
+lies in \(H_j=S_j\cap A_j\), including at stage zero with
+\(A_0=K(g)\).
+
+The change \(xJ_j\mapsto\tilde a xJ_j\) permutes \(T_j\)
+and preserves \(\mu\), since \(Q_{\tilde a x}=\tilde a
+Q_x\tilde a^{-1}\) and \(\tilde a\) normalizes \(A_j\).
+At a shared definite variable the two adjacent factors
+transform by the source and target Weil actions, with the
+dual action on the adjoint factor. Indeed the block extension
+fixes the string frequency, and the changes of variables
+in the zero terms preserve the removed line and give the
+determinant factors of Section~\ref{sec:paired-arrow-evaluation}.
+Applying this permutation at all shared variables, with
+the terminal action one, thus fixes the sum of evaluated
+tensors. The same argument at stage zero permutes the
+original source classes. In the composed integral the
+coset volume at each \(K_j^X\) cancels the reciprocal level
+volume, and the stabilizers are trivial by the marked-level
+condition of Section~\ref{sec:hermitian-spaces}.
 Consequently the values are sums of compositions
 of the Schur matrices of jets, without new
 denominators from the classes. The coefficient

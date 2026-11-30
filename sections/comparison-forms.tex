@@ -1,9 +1,8 @@
 \subsection{The integral comparison forms}
 \label{sec:comparison-forms}
 
-Fix \(j\). Here an allowable twist \(\eta\) has weight zero and
-nontrivial tame residue character at every place of its support
-\(Q\). The support is disjoint from its conjugate and
+Fix \(j\). An allowable twist \(\eta\) has weight zero, with
+nontrivial tame residue character throughout its support \(Q\). The support is disjoint from its conjugate and
 \(\operatorname{N}Q\) is prime to \(gN\). The trivial twist has
 empty support. Write
 \(\mathfrak m=\prod_{w\in S_g}\mathfrak p_w\),
@@ -609,22 +608,43 @@ rapid decay on the carrier group, so the integral and
 finite class sums can be interchanged.
 
 On the class-sum side write \(D\) for the second square
-residue block of size \(n''\). The function
-\(F(M')=\sum_{A'} f_i(\overline{M'}A')\) is unchanged
-by left multiplication by a matrix in the residue subgroup
-of \(J_{\eta,i}\), since \(s_i\overline D=s_i\) there.
-The maximal-level sum for
-\(\chi_\eta(\det D)F(D^{-1}M')\) is therefore the
-\(J_{\eta,i}\)-class sum for
-\(1_{J_{\eta,i}}(D)\chi_\eta(\det D)F(M')\).
-Indeed the translates indexed by the cosets of the
-residue subgroup partition the unit square blocks,
-and each translates back by the finite compact action.
-Dividing the quotient integral by the volume of the
-subgroup multiplies the maximal-level class sum by the
-number of these cosets. The real compact action fixes
-the stacked determinant vector on the right by the
-weight identity for \(\alpha\).
+residue block of size \(n''\). Let \(K_0\) be the standard
+compact of \(V''\), \(K_i=J_{\eta,i}\), and \(\mathcal H\)
+the image of \(K_i\) in the residue group at
+\(\mathfrak M_\eta\). The full and restricted data are
+\[
+ \begin{gathered}
+  F(M')=\sum_{A'} f_i(\overline{M'}A'),\\
+  \Phi_{K_0}(M',D)=\chi_\eta(\det D)F(D^{-1}M'),\qquad
+  \Phi_{K_i}=\mathbf1_{\{D\in\mathcal H\}}\Phi_{K_0}.
+ \end{gathered}
+\]
+The full datum is zero for noninvertible \(D\). For
+\(A\in\mathcal H\) the relation \(s_i\bar A=s_i\) gives
+\(F(AM')=F(M')\), so the restricted datum uses \(F(M')\)
+on its support. Reduction at the selected split places is
+surjective and \(K_i\) is the inverse image of \(\mathcal H\).
+The finite action of a lift with residue \(A\) satisfies
+\[
+ \chi_\eta(\det A)\Phi_{K_i}(A^{-1}M',A^{-1}D)
+       =\mathbf1_{\{D\in A\mathcal H\}}\Phi_{K_0}(M',D).
+\]
+The real compact action fixes the paired scalar integrand
+by the weight identity for \(\alpha\). Thus the associated
+integrands satisfy \(f_{K_0}(h)=\sum_{kK_i} f_{K_i}(hk)\),
+where the sum is over \(K_0/K_i\).
+On the same rational quotient, right invariance and
+\eqref{eq:exchange-class-level} now give
+\[
+ \Sigma_{K_i}f_{K_i}
+ =\frac{\int f_{K_i}}{\vol K_i}
+ =\frac{\int f_{K_0}}{\vol K_0}
+ =\Sigma_{K_0}f_{K_0}.
+\]
+The stabilizer of a \(K_0\)-class acts on \(K_0/K_i\), giving
+the refined \(K_i\)-classes with weights equal to the reciprocals
+of their own stabilizer orders. The factor \([K_0:K_i]\) in the
+full integral cancels the same ratio of compact volumes.
 
 The columns of \(D\) off \(J\) are those of the
 identity, and the columns in \(J\) give
@@ -723,10 +743,9 @@ In particular \(\theta_\eta(e_0H)=e_0\theta_\eta(H)\).
 The image \(Z_\eta\) is in the \(e_0\)-part by adjunction
 and unitarity of the marked actions.
 
-We first specify the finite reproduction argument used on
-both indefinite groups. Let \(S,T\) be the two spaces in the
-kernel, with \(T\) definite, \(\dim T>2\dim S\), and use
-unramified splitting characters and the finite vector
+For finite reproduction on either indefinite group, let \(S,T\)
+be the kernel spaces, with \(T\) definite and \(\dim T>2\dim S\).
+Use unramified splitting characters and the finite vector
 \(1_{\{X=e\}}\) modulo \(\mathfrak m^2\) for a coordinate
 embedding \(e\colon S\to T\). Suppose that a nonzero holomorphic
 Fock vector \(v_0\) has the normalized real matrix coefficient

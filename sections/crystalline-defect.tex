@@ -325,9 +325,8 @@ trivial lattice of all cocycles as the quotient. Below a
 constant at label \(i\) is the projection of \(1\otimes c\)
 to that label, with \(c\) in this trivial quotient.
 
-We recall the period-lattice operations used in the
-proof. At label \(i\) write \(i-a\) for the label
-\(a\) steps backwards under Frobenius. A lift has
+At label \(i\), write \(i-a\) for the label \(a\) steps
+backwards under Frobenius. A lift has
 exponents \(o_a(u)\) when every invariant period
 functional of type \(u\) at \(i-a\), evaluated on the
 inverse \(a\)-fold Frobenius translate of the lift,
@@ -1124,13 +1123,32 @@ level zero at \(i\) to level one at \(i+1\),
 sending \(z^a\) to \(z^{pa}\).
 
 \paragraph{The integral divided difference.}
-Let \(g\) belong to the chart subgroup and write
-\(\delta=z\tau\). The Teichm\"uller ratio \(g(z)/z\)
-has untilt \(1\), so \(g(z)/z-1\) is divisible by
-\(\mu_\epsilon\). Since \(g\) fixes the coefficient
-Witt vectors, passing from \(z\) to power series gives
-\(\delta\mathcal E\mid (g-1)v\) for
-\(v\in\mathfrak S\).
+Let \(g\) belong to the chart subgroup and put \(\delta=z\tau\).
+The ratio of the two compatible systems defining \(g(z)/z\)
+is a tilt unit \(u\), so \(g(z)/z=[u]\).
+Since \(g\) fixes \(\theta(z)\), one has \(u^\sharp=1\).
+For every \(m\ge0\) the Teichm\"uller formula gives
+\[
+ \theta\varphi^m([u]-1)=(u^\sharp)^{p^m}-1=0 .
+\]
+The common kernel above is \(\mu_\epsilon A_{\inf}\).
+Using \(\mu_\epsilon=\tau\xi\) and the equality of the
+ideals of \(\xi\) and \(\mathcal E\) therefore gives
+\[
+ g(z)-z\in z\mu_\epsilon A_{\inf}
+             =\delta\mathcal E A_{\inf}.
+\]
+For \(v=\sum_{n\ge0}a_nz^n\in\mathfrak S\), the coefficients
+\(a_n\) are fixed by \(g\), and
+\[
+ (g-1)v=(g(z)-z)\sum_{n\ge1}a_n
+                       \sum_{t=0}^{n-1}g(z)^t z^{n-1-t}.
+\]
+The \(n\)-th term of the quotient sum lies in
+\(z^{n-1}A_{\inf}\), since \(g(z)/z\) is a unit.
+Completeness for \((p,z)\) gives convergence in
+\(A_{\inf}\) and hence
+\((g-1)\mathfrak S\subseteq\delta\mathcal E A_{\inf}\).
 
 For a value-field point \(x\) of the unlocalized
 lattice, the crystalline functionals have
@@ -1175,18 +1193,24 @@ the same approximation with \(r\) replaced by
 congruence shows \(gv-v\in\operatorname{Fil}^1\).
 Division by \(\mathcal E\) lowers this exponent at
 index zero by one and keeps every other exponent.
-Thus \((g-1)/(\delta\mathcal E)\) maps the
-value-field lifts at level one to the extended
-level-one lattice, preserving the label.
-It follows that if \(f\in I_{1,i}^{[q]}\) and
+Thus \(D_g=(g-1)/(\delta\mathcal E)\) maps the value-field
+lifts at level one to the extended level-one lattice,
+preserving the label. Let \(f\in\mathfrak S\cap I_{1,i}^{[q]}\)
+and let \(\alpha,\beta\in A_{\inf}\) satisfy
 \[
- z\tau\mathcal E(s+\beta f)=\alpha(gf-f),
+ \delta\mathcal E(s+\beta f)=\alpha(gf-f),
 \]
-then \(s\in I_{1,i}^{[q]}\). Apply
-\(\alpha(g-1)/(z\tau\mathcal E)-\beta\) to a lift
-of \((f-p^q v)c_i\). Its projection is
-\(\bigl(s-p^q(\alpha(gv-v)/(\delta\mathcal E)-\beta v)\bigr)c_i\),
-with the same correction for every constant.
+where \(s\in A_{\inf}\) since \(D_g f\in A_{\inf}\).
+Choose \(u\in A_{\inf}\) with \(f-p^q u\in I_{1,i}\).
+As \(\lambda_0(f)=f\), the common correction
+\(v=\lambda_0(u)\in\mathfrak S\) gives a value-field lift of
+\((f-p^qv)c_i\) for each constant \(c_i\). The chart fixes
+the constants and \(p^q\), so \(\alpha D_g-\beta\) sends this lift to an
+extended level-one point projecting to
+\(\bigl(s-p^q(\alpha D_gv-\beta v)\bigr)c_i\).
+The term \(\alpha D_gv-\beta v\) lies in \(A_{\inf}\)
+and is the same for every \(c_i\). Thus
+\(s\in I_{1,i}+p^qA_{\inf}=I_{1,i}^{[q]}\).
 
 \paragraph{Two scalar steps.}
 Choose \(g\) acting by \(g(z)=[\epsilon]z\).
@@ -1211,9 +1235,11 @@ contributes another unit since its geometric sum is
 congruent to that exponent modulo \(\tau\).
 Lifting the units and using the association of
 \(\mu_\epsilon\) and \(\tau\mathcal E\) gives the
-displayed relation. Applied to \(z^n\), it gives
-the step \(z^n\mapsto p^{v_p(n)}z^{n-1}\) in the
-level-one ideal. Thus lowering an exponent \(n\) to
+displayed relation. For \(f=z^n\), the step gives
+\(s=p^{v_p(n)}z^{n-1}\) with the same membership in
+\(I_{1,i}^{[q]}\). Both terms belong to \(\mathfrak S\),
+so the step can be repeated, carrying along the powers of \(p\).
+Thus lowering an exponent \(n\) to
 \(pa\) costs \(v_p(n!)-v_p((pa)!)\), and Frobenius
 then gives \(z^a\) at level zero one label earlier.
 For the other step use \(\mathcal E_b=\varphi^b(\mathcal E)\)
@@ -1261,16 +1287,16 @@ Write \(g(z)/z=1+\tau\mathcal E v_1\) and
 \((g(z)/z)^a-1=\tau\mathcal E v_1T_1\).
 For \(f=z^a\mathcal E^n\), the divided difference with
 \(\alpha=z\upsilon\) and
-\(\beta=zB+\upsilon v_1T_1\omega^n\) gives exactly
-\(p^C z^{a+1}\mathcal E^{n-1}\).
-Iterating replaces \(\mathcal E^n\) by \(z^n\) at cost
+\(\beta=zB+\upsilon v_1T_1\omega^n\) gives
+\(s=p^C z^{a+1}\mathcal E^{n-1}\). Both \(f\) and \(s\)
+belong to \(\mathfrak S\). Iterating replaces
+\(\mathcal E^n\) by \(z^n\) at cost
 \(\mathfrak d n+v_p(n!)\).
 
-These operations give a starting multiplier at every
-label. The inclusion \(\tau^H(A_{\inf}\otimes T)\)
-in the level-zero lattice uses the absolute bound \(H\)
-of the frame construction. Applying the label projector
-lifts every constant multiplied by \(\tau^H\).
+The absolute bound \(H\) of the frame construction puts
+\(\tau^H(A_{\inf}\otimes T)\) in the level-zero lattice.
+Applying the label projector lifts every constant multiplied
+by \(\tau^H\), giving a starting multiplier at every label.
 In the rank-one valuation ring of the tilt,
 some power of \(z\bmod p\) is divisible by
 \(\tau\bmod p\). Thus \(z\) is in the radical of every
