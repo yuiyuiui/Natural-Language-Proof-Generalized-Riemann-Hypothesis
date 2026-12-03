@@ -81,3 +81,6 @@ We thank @RayzorYv for pointing out the dimension mismatch and
 
 We thank Professor Baiying Liu (Purdue University) for his careful reading
 of the manuscript and detailed mathematical feedback.
+
+We thank @rongyulin for pointing out the reversal of the two scales in
+the Introduction.
